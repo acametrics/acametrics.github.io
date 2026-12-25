@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scholar h-Curve — Historical h-Index &amp; Missing Citation Analytics</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      color: #f8fafc;
+      background: linear-gradient(135deg, #0b1e5e 0%, #194cd0 55%, #2f7cf6 100%);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 56px 24px 72px; }
+    .hero { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+    .hero img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 12px 28px rgba(0,0,0,0.32); }
+    h1 { margin: 0; font-size: 2.1rem; letter-spacing: -0.02em; }
+    .sub { color: #dbeafe; margin-top: 6px; font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 28px 0; }
+    .card {
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 14px;
+      padding: 18px 20px;
+      backdrop-filter: blur(8px);
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; color: #7dd3fc; }
+    .card p { margin: 0; font-size: 0.93rem; color: #e2e8f0; line-height: 1.5; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.18); font-size: 0.9rem; color: #cbd5e1; }
+    a { color: #a7f3d0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <img src="app_icon.png" alt="Scholar h-Curve icon" />
+      <div>
+        <h1>Scholar h-Curve</h1>
+        <div class="sub">Historical h-index curves, uncapped citation alerts &amp; missing-citation recovery.</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Year-by-Year h-Index Curves</h3>
+        <p>Reconstruct exact historical h-index growth over time, pinch-to-zoom, and compare multiple researchers by Calendar Year or Career Year.</p>
+      </div>
+      <div class="card">
+        <h3>Find Missing Citations</h3>
+        <p>Audit your papers against OpenAlex Graph, exact quoted Full-Text search, and live arXiv bibliography verification to uncover citations Google Scholar missed.</p>
+      </div>
+      <div class="card">
+        <h3>Citation Watchtower</h3>
+        <p>Track your pinned profile with uncapped new-citation feeds, per-paper notification muting, Path to next h-index, and "How was I cited?" context extraction.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        <strong>Support:</strong> <a href="mailto:mohsenghafoorian@gmail.com">mohsenghafoorian@gmail.com</a>
+        &nbsp;&bull;&nbsp;
+        <a href="privacy.html">Privacy Policy</a>
+      </p>
+      <p style="font-size: 0.82rem; opacity: 0.85;">
+        Scholar h-Curve is an independent analytics tool and is not affiliated with or endorsed by Google LLC or Google Scholar.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
